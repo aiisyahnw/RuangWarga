@@ -1,0 +1,532 @@
+/* RuangWarga Civic Tech — Design System CSS
+   Converted from DESIGN.md. Import this file into your project.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Colors */
+  --color-surface: #faf8ff;
+  --color-surface-dim: #d2d9f4;
+  --color-surface-bright: #faf8ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f2f3ff;
+  --color-surface-container: #eaedff;
+  --color-surface-container-high: #e2e7ff;
+  --color-surface-container-highest: #dae2fd;
+  --color-on-surface: #131b2e;
+  --color-on-surface-variant: #3f4944;
+  --color-inverse-surface: #283044;
+  --color-inverse-on-surface: #eef0ff;
+  --color-outline: #6f7973;
+  --color-outline-variant: #bec9c2;
+  --color-surface-tint: #1b6b51;
+
+  --color-primary: #065f46;
+  --color-primary-dark: #064e3b;
+  --color-primary-base: #004532;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #065f46;
+  --color-on-primary-container: #8bd6b7;
+  --color-secondary: #059669;
+  --color-secondary-bright: #10b981;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #82f5c1;
+  --color-tertiary: #34d399;
+  --color-tertiary-soft: #ecfdf5;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+
+  --color-background: #f8fafc;
+  --color-white: #ffffff;
+  --color-neutral-50: #f8fafc;
+  --color-neutral-100: #f1f5f9;
+  --color-neutral-200: #e2e8f0;
+  --color-neutral-300: #cbd5e1;
+  --color-neutral-400: #94a3b8;
+  --color-neutral-700: #334155;
+  --color-neutral-900: #0f172a;
+
+  /* Report status colors */
+  --status-submitted-text: #b45309;
+  --status-submitted-bg: #fef3c7;
+  --status-submitted-border: #fde68a;
+  --status-verification-text: #0369a1;
+  --status-verification-bg: #e0f2fe;
+  --status-verification-border: #bae6fd;
+  --status-progress-text: #4338ca;
+  --status-progress-bg: #eef2ff;
+  --status-progress-border: #c7d2fe;
+  --status-resolved-text: #047857;
+  --status-resolved-bg: #d1fae5;
+  --status-resolved-border: #a7f3d0;
+  --status-rejected-text: #b91c1c;
+  --status-rejected-bg: #fee2e2;
+  --status-rejected-border: #fecaca;
+
+  /* Typography */
+  --font-family: 'Plus Jakarta Sans', sans-serif;
+  --font-display-lg: 48px;
+  --font-headline-xl: 36px;
+  --font-headline-lg: 28px;
+  --font-headline-md: 22px;
+  --font-headline-sm: 18px;
+  --font-body-lg: 16px;
+  --font-body-md: 14px;
+  --font-body-sm: 12px;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --gutter: 1rem;
+  --page-margin: 1rem;
+
+  /* Radius */
+  --radius-sm: 0.25rem;
+  --radius: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Elevation */
+  --shadow-popover: 0 4px 16px -2px rgba(15, 23, 42, 0.06),
+                    0 2px 6px -1px rgba(15, 23, 42, 0.03);
+  --shadow-modal: 0 20px 25px -5px rgba(15, 23, 42, 0.1),
+                  0 8px 10px -6px rgba(15, 23, 42, 0.05);
+}
+
+/* Base */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-family);
+  color: var(--color-neutral-900);
+  background: var(--color-background);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-family);
+  font-size: var(--font-body-md);
+  line-height: 1.5;
+  background: var(--color-background);
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(100% - 2 * var(--page-margin), 1280px);
+  margin-inline: auto;
+}
+
+/* Typography */
+.display-lg {
+  font-size: var(--font-display-lg);
+  font-weight: 800;
+  line-height: 1.167;
+  letter-spacing: -0.03em;
+}
+.headline-xl {
+  font-size: var(--font-headline-xl);
+  font-weight: 700;
+  line-height: 1.222;
+  letter-spacing: -0.02em;
+}
+.headline-lg {
+  font-size: var(--font-headline-lg);
+  font-weight: 700;
+  line-height: 1.286;
+  letter-spacing: -0.02em;
+}
+.headline-md {
+  font-size: var(--font-headline-md);
+  font-weight: 600;
+  line-height: 1.273;
+  letter-spacing: -0.01em;
+}
+.headline-sm {
+  font-size: var(--font-headline-sm);
+  font-weight: 600;
+  line-height: 1.333;
+}
+.body-lg { font-size: var(--font-body-lg); line-height: 1.5; }
+.body-md { font-size: var(--font-body-md); line-height: 1.429; }
+.body-sm { font-size: var(--font-body-sm); line-height: 1.333; }
+.label-lg, .label-md, .label-sm { font-weight: 600; }
+.label-lg { font-size: 14px; line-height: 20px; letter-spacing: 0.01em; }
+.label-md { font-size: 12px; line-height: 16px; letter-spacing: 0.02em; }
+.label-sm { font-size: 11px; line-height: 14px; letter-spacing: 0.03em; }
+.numeric { font-variant-numeric: tabular-nums; }
+
+/* Layout */
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 2rem;
+}
+.grid-8 {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+/* Surfaces and cards */
+.card {
+  background: var(--color-white);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+}
+.panel-elevated {
+  background: var(--color-white);
+  border: 1px solid var(--color-neutral-300);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-popover);
+}
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(15, 23, 42, 0.60);
+}
+.modal {
+  width: min(100%, 640px);
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-modal);
+  padding: var(--space-lg);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+.btn-primary {
+  color: var(--color-white);
+  background: var(--color-primary);
+}
+.btn-primary:hover { background: var(--color-primary-dark); }
+.btn-secondary {
+  color: var(--color-neutral-900);
+  background: var(--color-white);
+  border-color: var(--color-neutral-300);
+}
+.btn-secondary:hover { background: var(--color-neutral-100); }
+.btn:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--color-tertiary);
+  outline-offset: 2px;
+}
+
+/* Status badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 600;
+}
+.badge::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  flex: 0 0 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.badge-submitted {
+  color: var(--status-submitted-text);
+  background: var(--status-submitted-bg);
+  border-color: var(--status-submitted-border);
+}
+.badge-verification {
+  color: var(--status-verification-text);
+  background: var(--status-verification-bg);
+  border-color: var(--status-verification-border);
+}
+.badge-progress {
+  color: var(--status-progress-text);
+  background: var(--status-progress-bg);
+  border-color: var(--status-progress-border);
+}
+.badge-resolved {
+  color: var(--status-resolved-text);
+  background: var(--status-resolved-bg);
+  border-color: var(--status-resolved-border);
+}
+.badge-rejected {
+  color: var(--status-rejected-text);
+  background: var(--status-rejected-bg);
+  border-color: var(--status-rejected-border);
+}
+
+/* Category chips */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.375rem 0.75rem;
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-full);
+  color: var(--color-neutral-700);
+  background: var(--color-neutral-100);
+  font-size: 12px;
+  font-weight: 600;
+}
+.chip-active {
+  color: var(--color-white);
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+/* Citizen report card */
+.report-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+}
+.report-card__header,
+.report-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.report-card__title {
+  margin: 0.75rem 0 0.375rem;
+  font-size: 18px;
+  line-height: 1.333;
+  font-weight: 600;
+}
+.report-card__address {
+  color: var(--color-on-surface-variant);
+  font-size: 13px;
+}
+.report-card__image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-top: 1rem;
+}
+.report-card__footer {
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+
+/* Form fields */
+.form-field {
+  display: grid;
+  gap: 0.375rem;
+}
+.input,
+.textarea,
+.select {
+  width: 100%;
+  color: var(--color-neutral-900);
+  background: var(--color-white);
+  border: 1px solid var(--color-neutral-300);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+}
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--color-neutral-400);
+}
+.input:focus,
+.textarea:focus,
+.select:focus {
+  border-color: var(--color-secondary);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--color-tertiary-soft);
+}
+.textarea { min-height: 120px; resize: vertical; }
+.location-picker {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-neutral-300);
+  border-radius: var(--radius);
+  background: var(--color-white);
+}
+.upload-box {
+  display: grid;
+  place-items: center;
+  gap: 0.5rem;
+  min-height: 160px;
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--color-on-surface-variant);
+  background: var(--color-neutral-50);
+  border: 2px dashed var(--color-neutral-400);
+  border-radius: var(--radius-md);
+}
+
+/* Checkbox and radio */
+.choice {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+/* Civic timeline */
+.timeline {
+  position: relative;
+  display: grid;
+  gap: 1.5rem;
+  padding-left: 2rem;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 11px;
+  width: 2px;
+  background: var(--color-neutral-200);
+}
+.timeline__item {
+  position: relative;
+}
+.timeline__node {
+  position: absolute;
+  top: 0;
+  left: -2rem;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--color-neutral-300);
+  border-radius: 50%;
+  background: var(--color-white);
+  z-index: 1;
+}
+.timeline__item.is-complete .timeline__node {
+  color: var(--color-white);
+  background: var(--color-secondary-bright);
+  border-color: var(--color-secondary-bright);
+}
+.timeline__item.is-current .timeline__node {
+  border-color: var(--color-secondary);
+  box-shadow: 0 0 0 6px var(--color-tertiary-soft);
+}
+
+/* Responsive breakpoints */
+@media (min-width: 768px) {
+  :root {
+    --gutter: 1.5rem;
+    --page-margin: 2rem;
+  }
+  .card, .report-card { padding: 1.5rem; }
+}
+@media (min-width: 1025px) {
+  :root {
+    --gutter: 2rem;
+    --page-margin: 3rem;
+  }
+  .container { max-width: 1280px; }
+}
+@media (max-width: 767px) {
+  .display-lg { font-size: 32px; line-height: 40px; letter-spacing: -0.02em; }
+  .headline-xl { font-size: 28px; line-height: 36px; }
+  .headline-lg { font-size: 24px; line-height: 32px; }
+  .grid-12, .grid-8, .grid-4 {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+
+/* Global defaults for the generated RuangWarga page.
+   Layout and component styling are supplied by Tailwind utility classes in index.html. */
+html {
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family, 'Plus Jakarta Sans', sans-serif);
+  background: var(--color-background, #faf8ff);
+  color: var(--color-on-surface, #131b2e);
+}
+img {
+  max-width: 100%;
+}
+button, input, select, textarea {
+  font: inherit;
+}
+a {
+  color: inherit;
+}
+
+/* Fallback dasar halaman; komponen/layout utama tetap memakai utility Tailwind di index.html. */
+:root {
+  color-scheme: light;
+}
+html {
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #faf8ff;
+  color: #131b2e;
+}
+img {
+  max-width: 100%;
+}
+button, input, select, textarea {
+  font: inherit;
+}
+a {
+  color: inherit;
+}
