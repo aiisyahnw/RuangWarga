@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masuk · RuangWarga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body data-layout="auth" data-page="login" data-root="">
+<div id="content">
+<h1>Masuk</h1>
+<p class="muted">Belum punya akun? <a href="register.html">Daftar sebagai warga</a></p>
+<form novalidate class="mt-2">
+  <div class="field"><label class="req" for="email">Email</label><input class="input" type="email" id="email" name="email" autocomplete="email"></div>
+  <div class="field"><label class="req" for="password">Password</label>
+    <div style="position:relative"><input class="input" type="password" id="password" name="password" autocomplete="current-password" style="padding-right:6.5rem">
+    <button type="button" class="btn btn-ghost btn-sm" data-toggle-pw style="position:absolute;right:4px;top:50%;transform:translateY(-50%)">Tampilkan</button></div></div>
+  <div class="flex between mb-2"><label class="check"><input type="checkbox" name="remember">Ingat saya</label><a class="small" href="lupa-password.html">Lupa password?</a></div>
+  <button class="btn btn-primary btn-block btn-lg" type="submit" data-busy-text="Masuk…">Masuk</button>
+</form>
+<div id="demo" class="card card-body mt-3 hidden">
+  <div class="section-title">Akun demo (mode mock) · password: <code>password</code></div>
+  <div class="flex flex-wrap">
+    <button class="btn btn-sm" data-email="warga@demo.id">Warga</button>
+    <button class="btn btn-sm" data-email="petugas@demo.id">Petugas</button>
+    <button class="btn btn-sm" data-email="admin@demo.id">Admin</button>
+  </div>
+</div>
+<p class="small mt-3"><a href="index.html">← Kembali ke beranda</a></p>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/mock-db.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/components/map.js"></script>
+<script src="js/components/uploader.js"></script>
+<script src="js/components/region-select.js"></script>
+<script src="js/components/report-view.js"></script>
+<script src="js/pages/auth.js"></script>
+</body>
+</html>
