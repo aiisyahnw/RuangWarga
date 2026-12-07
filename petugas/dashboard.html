@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · LaporFasum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/components.css">
+</head>
+<body data-layout="app" data-role="petugas" data-nav="dashboard" data-title="Dashboard" data-page="dashboard" data-root="../">
+<div id="content">
+<div class="page-head"><div><h1>Dashboard Petugas</h1><p>Ringkasan tugas lapangan Anda.</p></div>
+  <div class="card card-body flex" style="padding:.7rem 1rem"><label class="switch"><input type="checkbox" id="avail"><span class="track"></span><span id="availLabel">…</span></label></div></div>
+<div class="grid grid-4" id="stats"><div class="card skeleton" style="height:92px"></div><div class="card skeleton" style="height:92px"></div><div class="card skeleton" style="height:92px"></div><div class="card skeleton" style="height:92px"></div></div>
+<div class="split mt-3">
+  <div class="card"><div class="card-head"><h3>Tugas aktif</h3><a class="small" href="tugas.html">Lihat semua</a></div><div id="tasks"><div class="loading"><span class="spinner"></span></div></div></div>
+  <div class="card"><div class="card-head"><h3>Profil petugas</h3></div><div class="card-body" id="profile"></div></div>
+</div>
+</div>
+
+<script src="../js/config.js"></script>
+<script src="../js/mock-db.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/components/map.js"></script>
+<script src="../js/components/uploader.js"></script>
+<script src="../js/components/region-select.js"></script>
+<script src="../js/components/report-view.js"></script>
+<script src="../js/pages/petugas.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profil · LaporFasum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/components.css">
+</head>
+<body data-layout="app" data-role="petugas" data-nav="profil" data-title="Profil" data-root="../">
+<div id="content">
+<div class="page-head"><div><h1>Profil</h1><p>Kelola data akun dan password.</p></div></div>
+<div class="split">
+  <div class="stack">
+    <div class="card"><div class="card-head"><h3>Data akun</h3></div><div class="card-body">
+      <form id="profileForm" novalidate>
+        <div class="field"><label class="req" for="name">Nama</label><input class="input" id="name" name="name"></div>
+        <div class="field"><label for="email">Email</label><input class="input" id="email" name="email" readonly><div class="hint">Email tidak dapat diubah.</div></div>
+        <div class="field"><label for="phone">No. HP</label><input class="input" id="phone" name="phone" type="tel"></div>
+        <button class="btn btn-primary" type="submit" data-busy-text="Menyimpan…">Simpan perubahan</button>
+      </form></div></div>
+    <div class="card"><div class="card-head"><h3>Ganti password</h3></div><div class="card-body">
+      <form id="passwordForm" novalidate>
+        <div class="field"><label class="req" for="current_password">Password saat ini</label><input class="input" type="password" id="current_password" name="current_password" autocomplete="current-password"></div>
+        <div class="form-row">
+          <div class="field"><label class="req" for="password">Password baru</label><input class="input" type="password" id="password" name="password" autocomplete="new-password"></div>
+          <div class="field"><label class="req" for="password_confirmation">Konfirmasi</label><input class="input" type="password" id="password_confirmation" name="password_confirmation" autocomplete="new-password"></div>
+        </div>
+        <button class="btn btn-primary" type="submit" data-busy-text="Menyimpan…">Ganti password</button>
+      </form></div></div>
+  </div>
+  <div class="stack">
+    <div class="card"><div class="card-body center">
+      <div class="avatar" id="avatar" style="width:72px;height:72px;font-size:1.5rem;margin:0 auto .75rem"></div>
+      <div class="bold" id="roleLabel"></div><div class="small muted" id="since"></div>
+    </div></div>
+    <div class="card hidden" id="officerBox"><div class="card-head"><h3>Data petugas</h3></div><div class="card-body"></div></div>
+  </div>
+</div>
+</div>
+
+<script src="../js/config.js"></script>
+<script src="../js/mock-db.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/components/map.js"></script>
+<script src="../js/components/uploader.js"></script>
+<script src="../js/components/region-select.js"></script>
+<script src="../js/components/report-view.js"></script>
+<script src="../js/pages/profil.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buat Laporan · LaporFasum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/components.css">
+</head>
+<body data-layout="app" data-role="warga" data-nav="buat" data-title="Buat Laporan" data-root="../">
+<div id="content">
+<a class="back-link" id="back" href="laporan-saya.html"><svg class="i" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>Kembali</a>
+<div class="page-head"><div><h1>Buat Laporan</h1><p>Lengkapi tiga bagian di bawah ini.</p></div></div>
+<div id="formWrap">
+<div id="reviseInfo"></div>
+<form id="reportForm" novalidate>
+<div class="split">
+  <div class="stack">
+    <div class="card"><div class="card-head"><h3>1. Informasi kerusakan</h3></div><div class="card-body">
+      <div class="field"><label class="req" for="category_id">Kategori</label><select class="select" id="category_id" name="category_id"></select></div>
+      <div class="field"><label class="req" for="title">Judul <span class="counter" id="titleCount">0/150</span></label><input class="input" id="title" name="title" placeholder="Contoh: Jalan berlubang di depan SDN 03"></div>
+      <div class="field"><label class="req" for="description">Deskripsi</label><textarea class="textarea" id="description" name="description" placeholder="Jelaskan kondisi kerusakan, ukuran, dan dampaknya…"></textarea></div>
+    </div></div>
+    <div class="card"><div class="card-head"><h3>2. Lokasi</h3><button type="button" class="btn btn-sm" id="locate" data-busy-text="Mencari…"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8"/></svg>Gunakan lokasi saya</button></div><div class="card-body">
+      <div class="field" data-field="region_id"><label class="req">Wilayah</label><div id="region"></div></div>
+      <div class="field" data-field="location"><label class="req">Titik lokasi</label><div class="map" id="picker"></div>
+        <div class="coords" id="coords">Klik peta untuk menandai lokasi. Marker bisa digeser.</div>
+        <input type="hidden" name="latitude"><input type="hidden" name="longitude"></div>
+      <div class="field mb-0"><label for="address">Alamat / patokan <span class="muted">(opsional)</span></label><input class="input" id="address" name="address" placeholder="Nama jalan, nomor, atau patokan terdekat"></div>
+    </div></div>
+  </div>
+  <div class="stack">
+    <div class="card"><div class="card-head"><h3>3. Foto kerusakan</h3></div><div class="card-body">
+      <div class="field mb-0" data-field="images"><div id="uploader"></div></div>
+    </div></div>
+    <div class="card"><div class="card-body">
+      <button class="btn btn-primary btn-block btn-lg" type="submit" data-busy-text="Mengirim…">Kirim laporan</button>
+      <p class="xs muted mt-1 mb-0">Laporan akan diverifikasi admin. Anda mendapat notifikasi setiap status berubah.</p>
+    </div></div>
+  </div>
+</div>
+</form>
+</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="../js/config.js"></script>
+<script src="../js/mock-db.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/components/map.js"></script>
+<script src="../js/components/uploader.js"></script>
+<script src="../js/components/region-select.js"></script>
+<script src="../js/components/report-view.js"></script>
+<script src="../js/pages/warga-form.js"></script>
+</body>
+</html>

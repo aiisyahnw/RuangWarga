@@ -1,0 +1,75 @@
+/* ===== Base: variabel, reset, tipografi, utilitas ===== */
+:root {
+  --c-primary: #0f6b58;
+  --c-primary-600: #0c5a4a;
+  --c-primary-50: #e8f4f0;
+  --c-accent: #f2a93b;
+  --c-text: #1c2421;
+  --c-muted: #5f6b66;
+  --c-border: #dfe5e2;
+  --c-bg: #f5f7f6;
+  --c-surface: #ffffff;
+  --c-danger: #c8372d;
+  --c-danger-50: #fdecea;
+  --c-success: #1f8a4c;
+  --c-warning: #b7791f;
+
+  /* warna badge status */
+  --s-amber-bg: #fff4dc;  --s-amber-fg: #8a5a00;
+  --s-orange-bg: #ffe8d9; --s-orange-fg: #a3470d;
+  --s-blue-bg: #e3eefe;   --s-blue-fg: #1d4f9c;
+  --s-red-bg: #fde4e2;    --s-red-fg: #a52a20;
+  --s-gray-bg: #eceff1;   --s-gray-fg: #4b5559;
+  --s-indigo-bg: #ebe8fd; --s-indigo-fg: #4a3aa8;
+  --s-cyan-bg: #dff4f7;   --s-cyan-fg: #0d6371;
+  --s-green-bg: #e0f4e7;  --s-green-fg: #17713d;
+
+  --radius: 10px;
+  --radius-sm: 6px;
+  --shadow: 0 1px 2px rgba(16, 24, 20, .06), 0 1px 3px rgba(16, 24, 20, .08);
+  --shadow-lg: 0 10px 30px rgba(16, 24, 20, .16);
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --sidebar-w: 248px;
+  --topbar-h: 60px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--c-text);
+  background: var(--c-bg);
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--c-primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1, h2, h3, h4 { line-height: 1.25; margin: 0 0 .5em; font-weight: 700; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.25rem; }
+h3 { font-size: 1.05rem; }
+p { margin: 0 0 1em; }
+hr { border: 0; border-top: 1px solid var(--c-border); margin: 1.25rem 0; }
+code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; }
+svg.i { width: 18px; height: 18px; flex: none; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* utilitas */
+.muted { color: var(--c-muted); }
+.small { font-size: .85rem; }
+.xs { font-size: .78rem; }
+.bold { font-weight: 700; }
+.center { text-align: center; }
+.right { text-align: right; }
+.nowrap { white-space: nowrap; }
+.hidden { display: none !important; }
+.flex { display: flex; align-items: center; gap: .5rem; }
+.flex-wrap { flex-wrap: wrap; }
+.between { justify-content: space-between; }
+.grow { flex: 1; }
+.stack > * + * { margin-top: 1rem; }
+.mt-0 { margin-top: 0; } .mt-1 { margin-top: .5rem; } .mt-2 { margin-top: 1rem; } .mt-3 { margin-top: 1.5rem; }
+.mb-0 { margin-bottom: 0; } .mb-1 { margin-bottom: .5rem; } .mb-2 { margin-bottom: 1rem; }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

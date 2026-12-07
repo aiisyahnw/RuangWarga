@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tugas Saya · LaporFasum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/components.css">
+</head>
+<body data-layout="app" data-role="petugas" data-nav="tugas" data-title="Tugas Saya" data-page="tugas" data-root="../">
+<div id="content">
+<div class="page-head"><div><h1>Tugas Saya</h1><p>Laporan yang ditugaskan kepada Anda.</p></div></div>
+<div class="tabs" id="tabs"><button data-scope="active" class="active">Aktif</button><button data-scope="history">Riwayat</button></div>
+<div class="card"><div class="table-wrap"><table class="table">
+  <thead><tr><th>Kode</th><th>Judul</th><th>Lokasi</th><th>Catatan penugasan</th><th>Ditugaskan</th><th>Status</th></tr></thead>
+  <tbody id="rows"></tbody></table></div><div id="pager"></div></div>
+</div>
+
+<script src="../js/config.js"></script>
+<script src="../js/mock-db.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/components/map.js"></script>
+<script src="../js/components/uploader.js"></script>
+<script src="../js/components/region-select.js"></script>
+<script src="../js/components/report-view.js"></script>
+<script src="../js/pages/petugas.js"></script>
+</body>
+</html>

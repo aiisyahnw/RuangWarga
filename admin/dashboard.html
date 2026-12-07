@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · LaporFasum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/components.css">
+</head>
+<body data-layout="app" data-role="admin" data-nav="dashboard" data-title="Dashboard" data-root="../">
+<div id="content">
+<div class="page-head"><div><h1>Dashboard Admin</h1><p id="total">…</p></div><a class="btn" href="laporan.html">Kelola laporan</a></div>
+<div class="card card-body mb-2"><div class="section-title">Distribusi status</div><div id="dist"></div></div>
+<div class="grid grid-4" id="stats"></div>
+<div class="grid grid-2 mt-3">
+  <div class="card"><div class="card-head"><h3>Menunggu verifikasi</h3><a class="small" href="laporan.html?status=submitted">Lihat semua</a></div><div id="queue"><div class="loading"><span class="spinner"></span></div></div></div>
+  <div class="card"><div class="card-head"><h3>Bukti menunggu review <span class="badge b-cyan plain" id="evCount">0</span></h3><a class="small" href="bukti.html">Lihat semua</a></div><div id="evq"><div class="loading"><span class="spinner"></span></div></div></div>
+</div>
+<div class="grid grid-3 mt-3">
+  <div class="card"><div class="card-head"><h3>Laporan per kategori</h3></div><div class="card-body" id="byCat"></div></div>
+  <div class="card"><div class="card-head"><h3>Laporan per kecamatan</h3></div><div class="card-body" id="byRegion"></div></div>
+  <div class="card"><div class="card-head"><h3>Laporan per bulan</h3></div><div class="card-body" id="byMonth"></div></div>
+</div>
+</div>
+
+<script src="../js/config.js"></script>
+<script src="../js/mock-db.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/components/map.js"></script>
+<script src="../js/components/uploader.js"></script>
+<script src="../js/components/region-select.js"></script>
+<script src="../js/components/report-view.js"></script>
+<script src="../js/pages/admin-dashboard.js"></script>
+</body>
+</html>

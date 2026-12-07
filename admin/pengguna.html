@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pengguna · LaporFasum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/components.css">
+</head>
+<body data-layout="app" data-role="admin" data-nav="pengguna" data-title="Manajemen Pengguna" data-root="../">
+<div id="content">
+<div class="page-head"><div><h1>Manajemen Pengguna</h1><p>Pengguna tidak bisa dihapus, hanya dinonaktifkan.</p></div><button class="btn btn-primary" id="addUser">+ Tambah pengguna</button></div>
+<form class="toolbar" id="filters">
+  <div class="search"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input class="input" name="q" placeholder="Cari nama atau email…" aria-label="Cari"></div>
+  <select class="select" name="role" aria-label="Peran"></select>
+  <select class="select" name="status" aria-label="Status"><option value="">Semua status</option><option value="active">Aktif</option><option value="inactive">Nonaktif</option></select>
+</form>
+<div class="card"><div class="table-wrap"><table class="table">
+  <thead><tr><th>Pengguna</th><th>Peran</th><th>No. HP</th><th>Status</th><th>Terdaftar</th><th></th></tr></thead>
+  <tbody id="rows"></tbody></table></div><div id="pager"></div></div>
+</div>
+
+<script src="../js/config.js"></script>
+<script src="../js/mock-db.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/components/map.js"></script>
+<script src="../js/components/uploader.js"></script>
+<script src="../js/components/region-select.js"></script>
+<script src="../js/components/report-view.js"></script>
+<script src="../js/pages/admin-pengguna.js"></script>
+</body>
+</html>
