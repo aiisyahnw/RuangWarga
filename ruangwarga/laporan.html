@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jelajah Laporan · RuangWarga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body data-layout="public" data-nav="laporan" data-root="">
+<div id="content">
+<div class="container page-pub">
+  <div class="page-head"><div><h1>Jelajah Laporan</h1><p>Cari laporan berdasarkan kode, judul, kategori, wilayah, atau status.</p></div>
+    <div class="seg" id="viewSeg"><button data-view="list" class="active"><svg class="i" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>Daftar</button><button data-view="map"><svg class="i" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg>Peta</button></div>
+  </div>
+  <form class="toolbar" id="filters">
+    <div class="search"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input class="input" name="q" placeholder="Cari kode laporan atau judul…" aria-label="Cari"></div>
+    <select class="select" name="category_id" aria-label="Kategori"></select>
+    <select class="select" name="region_id" aria-label="Wilayah"></select>
+    <select class="select" name="status" aria-label="Status"></select>
+    <button type="button" class="btn btn-ghost" id="reset">Reset</button>
+  </form>
+  <div class="small muted mb-1" id="count"></div>
+  <div id="list"></div>
+  <div id="pager" class="card mt-2" style="box-shadow:none"></div>
+  <div id="mapWrap" class="hidden"><div class="map tall" id="bigmap"></div><div id="legend"></div></div>
+</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="js/config.js"></script>
+<script src="js/mock-db.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/components/map.js"></script>
+<script src="js/components/uploader.js"></script>
+<script src="js/components/region-select.js"></script>
+<script src="js/components/report-view.js"></script>
+<script src="js/pages/laporan.js"></script>
+</body>
+</html>

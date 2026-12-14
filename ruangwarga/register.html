@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daftar · RuangWarga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body data-layout="auth" data-page="register" data-root="">
+<div id="content">
+<h1>Daftar akun warga</h1>
+<p class="muted">Sudah punya akun? <a href="login.html">Masuk</a></p>
+<form novalidate class="mt-2">
+  <div class="field"><label class="req" for="name">Nama lengkap</label><input class="input" id="name" name="name" autocomplete="name"></div>
+  <div class="field"><label class="req" for="email">Email</label><input class="input" type="email" id="email" name="email" autocomplete="email"></div>
+  <div class="field"><label for="phone">No. HP <span class="muted">(opsional)</span></label><input class="input" type="tel" id="phone" name="phone" autocomplete="tel" placeholder="08xxxxxxxxxx"></div>
+  <div class="field"><label class="req" for="password">Password</label>
+    <div style="position:relative"><input class="input" type="password" id="password" name="password" autocomplete="new-password" style="padding-right:6.5rem">
+    <button type="button" class="btn btn-ghost btn-sm" data-toggle-pw style="position:absolute;right:4px;top:50%;transform:translateY(-50%)">Tampilkan</button></div><div class="hint">Minimal 8 karakter.</div></div>
+  <div class="field"><label class="req" for="password_confirmation">Konfirmasi password</label>
+    <div style="position:relative"><input class="input" type="password" id="password_confirmation" name="password_confirmation" autocomplete="new-password" style="padding-right:6.5rem">
+    <button type="button" class="btn btn-ghost btn-sm" data-toggle-pw style="position:absolute;right:4px;top:50%;transform:translateY(-50%)">Tampilkan</button></div></div>
+  <button class="btn btn-primary btn-block btn-lg" type="submit" data-busy-text="Mendaftar…">Daftar</button>
+</form>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/mock-db.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/components/map.js"></script>
+<script src="js/components/uploader.js"></script>
+<script src="js/components/region-select.js"></script>
+<script src="js/components/report-view.js"></script>
+<script src="js/pages/auth.js"></script>
+</body>
+</html>

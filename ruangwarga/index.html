@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda · RuangWarga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body data-layout="public" data-nav="beranda" data-root="">
+<div id="content">
+<section class="hero"><div class="container">
+  <h1>Jalan rusak, lampu mati, got mampet? Laporkan di sini.</h1>
+  <p>Kirim foto dan titik lokasinya. Laporan diverifikasi admin, diteruskan ke petugas lapangan, dan setiap perubahan statusnya bisa Anda pantau.</p>
+  <div class="cta">
+    <a class="btn btn-accent btn-lg" href="warga/buat-laporan.html">Buat Laporan</a>
+    <a class="btn btn-ghost btn-lg" href="laporan.html">Jelajah laporan warga</a>
+  </div>
+</div></section>
+<div class="container hero-stats"><div class="grid grid-4" id="stats">
+  <div class="card stat skeleton" style="height:92px"></div><div class="card stat skeleton" style="height:92px"></div>
+  <div class="card stat skeleton" style="height:92px"></div><div class="card stat skeleton" style="height:92px"></div>
+</div></div>
+<section class="container mt-3">
+  <div class="page-head"><div><h2 class="mb-0">Laporan terbaru</h2><p>Laporan yang baru masuk dari warga.</p></div><a class="btn" href="laporan.html">Lihat semua</a></div>
+  <div class="report-grid" id="latest"><div class="loading"><span class="spinner"></span>Memuat…</div></div>
+</section>
+<section class="container mt-3">
+  <h2>Bagaimana laporan diproses</h2>
+  <div class="steps mt-2">
+    <div class="st card card-body"><h3>Kirim laporan</h3><p class="small muted mb-0">Isi kategori, lokasi di peta, dan foto kerusakan.</p></div>
+    <div class="st card card-body"><h3>Verifikasi</h3><p class="small muted mb-0">Admin memeriksa laporan. Laporan yang tidak valid akan ditolak beserta alasannya.</p></div>
+    <div class="st card card-body"><h3>Penanganan</h3><p class="small muted mb-0">Petugas lapangan ditugaskan dan mengirim bukti perbaikan.</p></div>
+    <div class="st card card-body"><h3>Selesai</h3><p class="small muted mb-0">Bukti disetujui admin, laporan ditutup, dan Anda mendapat notifikasi.</p></div>
+  </div>
+</section>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/mock-db.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/components/map.js"></script>
+<script src="js/components/uploader.js"></script>
+<script src="js/components/region-select.js"></script>
+<script src="js/components/report-view.js"></script>
+<script src="js/pages/index.js"></script>
+</body>
+</html>
