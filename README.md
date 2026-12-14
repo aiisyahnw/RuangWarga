@@ -70,36 +70,6 @@ js/pages/       satu file JS per halaman (atau per kelompok halaman)
 
 Setiap HTML hanya berisi `<div id="content">`. `layout.js` membungkusnya dengan navbar atau sidebar sesuai atribut `<body data-layout data-role data-nav>`, sekaligus mengecek login dan peran (guard).
 
-## Kontrak API untuk Laravel
-
-Format daftar ber-pagination: `{ data: [...], meta: { page, per_page, total, last_page } }`.
-Error validasi: status 422 `{ message, errors: { field: ["pesan"] } }`, langsung ditampilkan di bawah input.
-Upload memakai `multipart/form-data` dengan field `images[]`.
-
-| Method | Endpoint | Keterangan |
-|---|---|---|
-| POST | /login, /register, /logout | balikan `{ token, user: { id, name, email, phone, role } }` |
-| POST | /forgot-password, /reset-password | |
-| GET/PUT | /me · PUT /me/password | profil |
-| GET | /stats | statistik publik |
-| GET | /categories?all=1 · /regions | master |
-| GET | /reports?q&category_id&region_id&status&page · /reports/{code} | publik, termasuk `histories`, `images`, `is_followed` |
-| POST/DELETE | /reports/{code}/follow | ikuti / berhenti |
-| GET | /me/followed-reports · /me/summary · /me/reports · /me/reports/{code} | warga |
-| POST | /me/reports | buat laporan |
-| GET | /notifications?unread · /notifications/unread-count | |
-| POST | /notifications/{id}/read · /notifications/read-all | |
-| GET | /officer/summary · /officer/assignments?scope=active\|history · /officer/assignments/{id} · /officer/assignments/by-report/{code} | petugas |
-| POST | /officer/assignments/{id}/evidences | `action_description`, `images[]` |
-| GET | /admin/stats · /admin/reports?q&status&category_id&region_id · /admin/reports/{code} | admin (detail termasuk `evidences` + foto privat) |
-| POST | /admin/reports/{code}/verify\|reject | `{ note }` (wajib untuk reject) |
-| POST | /admin/reports/{code}/assignments | `{ officer_id, notes }` (nonaktifkan penugasan lama) |
-| GET | /admin/officers | petugas aktif |
-| POST | /admin/evidences/{id}/review | `{ approve, review_notes }` |
-| GET/POST/PUT | /admin/users?role=petugas · /admin/users/{id} · PUT /admin/users/{id}/active | kelola akun petugas, tanpa delete |
-| GET | /admin/roles | read-only |
-
-Foto bukti (`evidence_images`) ada di disk privat, jadi backend sebaiknya mengembalikan URL bertanda tangan (`temporaryUrl`) di field `path`.
 
 ## Pembaruan Maps (perbaikan frontend)
 
